@@ -1,6 +1,6 @@
 {
   "type": "forge:add_features",
-  "biomes": "#minecraft:is_overworld",
+  "biomes": "minecraft:ice_spikes",
   "features": "tungstunmod:tungstunore",
   "step": "underground_ores"
 }
