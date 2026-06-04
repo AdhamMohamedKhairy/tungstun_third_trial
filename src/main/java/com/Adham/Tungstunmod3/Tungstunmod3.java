@@ -40,7 +40,7 @@ import org.slf4j.Logger;
 import net.minecraftforge.event.TickEvent;
 import software.bernie.geckolib.animatable.GeoItem;
 
-// Hello
+// Helloa
 @Mod(Tungstunmod3.MOD_ID)
 public class Tungstunmod3
 {
